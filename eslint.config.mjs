@@ -1,4 +1,5 @@
 import { defineConfig } from "@fullstacksjs/eslint-config";
+import security from "eslint-plugin-security";
 import sonarjs from "eslint-plugin-sonarjs";
 import unicorn from "eslint-plugin-unicorn";
 
@@ -12,7 +13,11 @@ const baseRules = {
   eqeqeq: ["error", "always"],
   "no-console": "warn",
 };
-const plugins = [sonarjs.configs.recommended, unicorn.configs.recommended];
+const plugins = [
+  security.configs.recommended,
+  sonarjs.configs.recommended,
+  unicorn.configs.recommended,
+];
 const pluginsRules = {
   "unicorn/filename-case": "off",
   "unicorn/name-replacements": [

@@ -101,6 +101,7 @@ This setup combines code-quality rules, bug detection, maintainability checks, a
 ```js
 import { defineConfig } from "@fullstacksjs/eslint-config";
 import sabzidev from "@sabzidev/eslint-rules";
+import security from "eslint-plugin-security";
 import sonarjs from "eslint-plugin-sonarjs";
 import unicorn from "eslint-plugin-unicorn";
 
@@ -116,6 +117,7 @@ const baseRules = {
 };
 const plugins = [
   sabzidev.configs.recommended,
+  security.configs.recommended,
   sonarjs.configs.recommended,
   unicorn.configs.recommended,
 ];
