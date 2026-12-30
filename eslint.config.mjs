@@ -42,6 +42,7 @@ const pluginsRules = {
       },
     },
   ],
+  "unicorn/catch-error-name": ["error", { ignore: ["^err$"] }],
   "unicorn/no-null": "off",
   "unicorn/prefer-global-this": "off",
   "unicorn/default-export-style": "off",
