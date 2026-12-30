@@ -122,6 +122,12 @@ const plugins = [
   unicorn.configs.recommended,
 ];
 const pluginsRules = {
+  "import/extensions": [
+    "error",
+    "ignorePackages",
+    { js: "always", ts: "never" },
+  ],
+
   "unicorn/filename-case": "off",
   "unicorn/name-replacements": [
     "error",
