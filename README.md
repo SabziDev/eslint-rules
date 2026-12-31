@@ -148,6 +148,7 @@ const pluginsRules = {
         opts: false,
         env: false,
         btn: false,
+        db: false,
       },
     },
   ],
